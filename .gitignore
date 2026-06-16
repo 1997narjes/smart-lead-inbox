@@ -1,0 +1,29 @@
+# Clés API
+.env
+backend/.env
+ai-service/.env
+
+# Node
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+
+# Python
+venv/
+venv311/
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build
+dist/
+build/
+
+# CrewAI
+.crewai/
